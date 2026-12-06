@@ -1,8 +1,13 @@
 # Documentation kit for a weak LLM — build a governed multi-agent app without guessing
 
-**Markdown only. 23 files. No code.** These are the documents that make a limited-context model
+**Markdown only. 28 files. No code.** These are the documents that make a limited-context model
 succeed on a task it would otherwise fumble: fixed steps, exact commands, expected output, stop
 conditions, and the invariants it must never trade away.
+
+The full build book is included as `MASTER-BUILD-BOOK.md` (4.6 MB, 48 parts) — but **never open it
+whole**: a limited-context model that reads 4.6 MB learns nothing and forgets the steps. Open it by
+section only, when `docs/agent-build/INDEX.md` sends you there (§5 gate · §6 fleet · §7 gateway ·
+§8 approvals · §13 security · §42 evidence · §46 any use case · §47 domain playbooks · §48 the skill).
 
 The code these documents describe lives in `github.com/Ahmed-cherif/copilot-kit`
 (`examples/sentinel-app/` — 26 tests, `examples/travelops-min/` — 103 tests). Clone it when a step tells
@@ -35,6 +40,7 @@ A weak model fails in four predictable ways:
 | 10 | `docs/agent-build/instantiation.md` · `domain-playbooks.md` | a new enterprise case in ten steps; eight ready domain recipes |
 | 11 | `docs/agent-build/operations.md` · `enterprise-answers.md` | SLO/DR/runbooks; the fifteen questions buyers and reviewers ask |
 | 12 | `SKILL.md` | the same knowledge as a portable Agent Skill (Claude, pi, other agents) |
+| 13 | `MASTER-BUILD-BOOK.md` | the deep reference, **by section only** — code, schema, migrations, policy packs, proofs (4.6 MB, 48 parts) |
 
 ## How to drive a weak model with these files
 
@@ -65,8 +71,7 @@ failure visible instead of silent.
 
 ## Boundaries
 
-Not included, deliberately: source code, the 4.6 MB build book, the 57-chapter narrative book, PDFs,
-diagrams. A limited-context model drowns in them; the twelve steps do not need them. When a step
+Not included, deliberately: source code, the 57-chapter narrative book, PDFs, diagrams. A limited-context model drowns in them; the twelve steps do not need them. When a step
 requires the deep reference, `docs/agent-build/INDEX.md` names the exact section of the book to open.
 
 ## Licence
