@@ -82,7 +82,7 @@ curl -s localhost:8000/api/v1/requests -H 'content-type: application/json' \
 | SQL test fails with "multiple statements" | the guard is bypassed | `app/analytics/text_to_sql.py` — single statement, allow-listed tables |
 | `engine_unavailable` where you expected allow | OPA is not running (fail-closed, by design) | start OPA, or assert the deny in the test |
 | Branch error propagates and kills the run | failure returned as an exception | return `{"status": "error", "reason": …}` as a value |
-| Slot with no evidence still in the dossier | evidence rule skipped | `enforce_evidence` drops it; re-read `docs/invariants.md` §1 |
+| Slot with no evidence still in the dossier | evidence rule skipped | `enforce_evidence` drops it; re-read `docs/agent-build/invariants.md` §1 |
 | `Overfull \hbox` in a LaTeX build | unrelated to this repository | ignore — that belongs to the book toolchain |
 
 ## 5. What "verified" means here

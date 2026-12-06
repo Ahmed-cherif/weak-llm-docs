@@ -82,10 +82,10 @@ Full commands, expected strings and failure fixes: `VERIFY.md`.
 | Symptom | Read this |
 |---|---|
 | "I do not know the signature" | `docs/BUILD-GUIDE.md` §2 *Verified API reference* — every signature there was checked against vendor docs |
-| "Which file owns this?" | `docs/code-map.md` — module → responsibility → allowed I/O |
-| "What must never happen?" | `docs/invariants.md` — seven invariants with the test that proves each |
+| "Which file owns this?" | `docs/agent-build/code-map.md` — module → responsibility → allowed I/O |
+| "What must never happen?" | `docs/agent-build/invariants.md` — seven invariants with the test that proves each |
 | "The design is unclear" | `.github/copilot-instructions.md` — the gate ladder and the must/must-not list |
-| "I need a new domain" | `docs/instantiation.md` + `examples/travelops-min/domains/*.json` |
+| "I need a new domain" | `docs/agent-build/instantiation.md` + `examples/travelops-min/domains/*.json` |
 | "Tests fail and I do not know why" | `VERIFY.md` §4 *Failure → cause → fix* |
 | "I need the deep book" | not shipped here on purpose — see `README.md` §4 |
 
